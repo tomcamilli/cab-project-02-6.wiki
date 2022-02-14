@@ -30,6 +30,21 @@ We will use the provided spreadsheets to obtain the necessary data for the datab
 The only other system that allows users to view this data would be the provided spreadsheets. This is a highly inefficient way to access the data, since it requires manually looking through thousands of lines of information and no easy way to identify trends/patterns.
 
 ## Possible Other Applications
+The format of this database could be applied/refactored to many other areas where the same data is available, allowing others to draw their own conclusions about trends in energy demand in their area. Such areas might be other universities or corporate campuses to help identify the economic and environmental factors of energy demand. It could also be used as an aid in things like real estate investment to help get an idea of the costs associated with the buildings being purchased.
 
+## Performance
+We won’t have to worry about this aspect of the project, since the data samples will be relatively small, so PostgreSQL won’t have any performance issues retrieving or doing any other operations on the data.
 
+## Security
+GitHub should be able to provide some limited security to our code, since there is developer privacy. We’re also using a VM which will have authentication/authorization. Once the project leaves GitHub’s protection and is delivered to TCNJ facilities, we will have a login system and users with the admin status to change user permissions or delete unnecessary accounts.
+
+## Backup and Recovery
+In regard to version control, GitHub will allow us to backup previous versions of the code and make branches so in the event that we lose some portion of our code, we can always fall back upon older versions and recover them. Our group should plan to save their code to the repository often (and in separate branches) so it is organized and up to date, also preventing possible merge conflicts. Once the project leaves GitHub’s protection and is delivered to TCNJ facilities, we
+hope to have a backed-up version of the application, possibly on the cloud/Oracle
+cloud/web-application portal. We could also potentially implement a decentralized/peer-to-peer connection so in case one server goes down, the application won’t be deleted/lost.
+
+## Technologies and Database Concepts to Learn
+We will have a number of database concepts to learn for the completion of this project, such as PostgreSQL and how to write SQL schemas, which can be learned through reading the textbook and taking notes in class. We will also practice making ER diagrams and learn how to use querying in SQL, implementing certain operations such as delete, update/modify, and making transactions. We can also use the internet to learn how to make a proper UI for our database.
+
+## Diagrammatic Representation of System Boundary
 
