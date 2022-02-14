@@ -47,7 +47,7 @@ cloud/web-application portal. We could also potentially implement a decentralize
 We will have a number of database concepts to learn for the completion of this project, such as PostgreSQL and how to write SQL schemas, which can be learned through reading the textbook and taking notes in class. We will also practice making ER diagrams and learn how to use querying in SQL, implementing certain operations such as delete, update/modify, and making transactions. We can also use the internet to learn how to make a proper UI for our database.
 
 ## Diagrammatic Representation of System Boundary
-![](https://github.com/tomcamilli/cab-project-02-6/doc/2a/system_boundary_diagram.png)
+![](https://github.com/cab-project-02-6/doc/2a/system_boundary_diagram.png)
 
 ## Quad Chart
-![](https://github.com/tomcamilli/cab-project-02-6/doc/2a/quad_chart.png)
+![](https://github.com/cab-project-02-6/doc/2a/quad_chart.png)
