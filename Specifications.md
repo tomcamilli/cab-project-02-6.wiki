@@ -16,9 +16,9 @@ A database back-end and web-based UI/website that has multiple types of users.
 2. Ordinary users should be able to request data and identify patterns and trends in a visual format.
 
 - Use Case 1. Determine the energy consumption of a campus building on a Gross Square Footage basis.
-- Use Case 2. Determine the carbon equivalent emissions of a campus building on a Gross Square Footage basis.
-- Use Case 3. Determine the cost of energy for a campus building given square footage, usage types, building types, building age, and occupancy.
-- Use Case 4. Determine the pattern/trend for this building and the relationship between cost.
+- Use Case 2. Determine the approximate cost of energy for a campus building in a chosen month.
+- Use Case 3. Determine the approximate cost of energy for a campus building given a chosen energy source.
+
 
 ## Importance and Need for the Module
 The database should be able to have users query it and pull information from it. This format should make it easier for the stakeholders to understand the relationships between the factors impacting energy demand.
