@@ -1,1 +1,1 @@
-h
+Instructions for installing the application go here.
