@@ -1,0 +1,1 @@
+![](https://github.com/TCNJ-degoodj/cab-project-02-6/blob/main/doc/2b/schema.jpg)
