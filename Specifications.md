@@ -17,8 +17,9 @@ A database back-end and web-based UI/website that has multiple types of users.
 
 - Use Case 1. Determine the energy consumption of a campus building on a Gross Square Footage basis.
 - Use Case 2. Determine the approximate cost of energy for a campus building in a chosen month.
+![](https://github.com/TCNJ-degoodj/cab-project-02-6/blob/main/doc/2b/use_case_2.png)
 - Use Case 3. Determine the approximate cost of energy for a campus building given a chosen energy source.
-
+![](https://github.com/TCNJ-degoodj/cab-project-02-6/blob/main/doc/2b/use_case_3.png)
 
 ## Importance and Need for the Module
 The database should be able to have users query it and pull information from it. This format should make it easier for the stakeholders to understand the relationships between the factors impacting energy demand.
