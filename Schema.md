@@ -1,1 +1,1 @@
-![](https://github.com/TCNJ-degoodj/cab-project-02-6/blob/main/doc/3/relational_schema.jpg)
+![](https://github.com/TCNJ-degoodj/cab-project-02-6/blob/main/doc/4/schema_updated.png)
