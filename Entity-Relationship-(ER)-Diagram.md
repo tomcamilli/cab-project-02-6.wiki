@@ -1,1 +1,1 @@
-![](https://github.com/TCNJ-degoodj/cab-project-02-6/blob/main/doc/3/er_diagram.jpg)
+![](https://github.com/TCNJ-degoodj/cab-project-02-6/blob/main/doc/4/er_diagram_updated.png)
